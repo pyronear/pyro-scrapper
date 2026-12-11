@@ -1,7 +1,7 @@
 attrs==25.4.0 ; python_version >= "3.11" and python_version < "4.0"
 automat==25.4.16 ; python_version >= "3.11" and python_version < "4.0"
 black==24.10.0 ; python_version >= "3.11" and python_version < "4.0"
-certifi==2025.11.12 ; python_version >= "3.11" and python_version < "4.0"
+certifi==2026.10.19 ; python_version >= "3.11" and python_version < "4.0"
 cffi==2.0.0 ; python_version >= "3.11" and python_version < "4.0" and platform_python_implementation != "PyPy"
 charset-normalizer==3.4.4 ; python_version >= "3.11" and python_version < "4.0"
 click==8.3.1 ; python_version >= "3.11" and python_version < "4.0"
